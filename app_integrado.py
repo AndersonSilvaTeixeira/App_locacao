@@ -974,4 +974,3 @@ if __name__ == '__main__':
                 SELENIUM_DRIVER.quit()
                 SELENIUM_DRIVER = None
         logger.info("Aplicação encerrada.")
-        
