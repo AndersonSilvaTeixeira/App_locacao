@@ -1,0 +1,16 @@
+2025/09/03-09:54:49.329 2c4c Reusing MANIFEST C:\App_locacao\chrome_profile_whatsapp\Default\IndexedDB\https_web.whatsapp.com_0.indexeddb.leveldb/MANIFEST-017481
+2025/09/03-09:54:49.332 2c4c Recovering log #20101
+2025/09/03-09:54:49.357 2c4c Reusing old log C:\App_locacao\chrome_profile_whatsapp\Default\IndexedDB\https_web.whatsapp.com_0.indexeddb.leveldb/020101.log 
+2025/09/03-09:54:49.832 2c4c Level-0 table #20160: started
+2025/09/03-09:54:49.848 2c4c Level-0 table #20160: 601043 bytes OK
+2025/09/03-09:54:49.851 2c4c Delete type=0 #20101
+2025/09/03-09:54:49.852 2c4c Manual compaction at level-0 from '\x00C\x00\x00\x00' @ 72057594037927935 : 1 .. '\x00D\x00\x00\x00' @ 0 : 0; will stop at '\x00C\x00\x00\x05' @ 21688763 : 1
+2025/09/03-09:54:49.852 2c4c Compacting 1@0 + 0@1 files
+2025/09/03-09:54:49.871 2c4c Generated table #20161@0: 14493 keys, 269308 bytes
+2025/09/03-09:54:49.874 2c4c Generated table #20162@0: 57 keys, 4207 bytes
+2025/09/03-09:54:49.877 2c4c Generated table #20163@0: 117 keys, 3924 bytes
+2025/09/03-09:54:49.879 2c4c Generated table #20164@0: 90 keys, 3415 bytes
+2025/09/03-09:54:49.879 2c4c Compacted 1@0 + 0@1 files => 280854 bytes
+2025/09/03-09:54:49.881 2c4c compacted to: files[ 0 4 68 26 0 0 0 ]
+2025/09/03-09:54:49.882 2c4c Delete type=2 #20160
+2025/09/03-09:54:49.883 2c4c Manual compaction at level-0 from '\x00C\x00\x00\x05' @ 21688763 : 1 .. '\x00D\x00\x00\x00' @ 0 : 0; will stop at (end)
